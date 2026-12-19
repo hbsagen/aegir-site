@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071324">
+  <meta name="description" content="Ægir is the free maritime ground control ecosystem for Apple devices. Plan vessel missions on Mac, operate from iPad, and follow your fleet on iPhone.">
+  <meta property="og:title" content="Ægir | Maritime autonomy for Apple devices">
+  <meta property="og:description" content="Free maritime ground control. One connected ecosystem for autonomous boats.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://hbsagen.github.io/aegir-site/assets/social-preview.jpg">
+  <link rel="icon" href="assets/aegir-symbol.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Ægir — Maritime autonomy for Apple devices</title>
+  <script defer src="assets/rehearsal.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner shell">
+      <a href="#top" class="brand" aria-label="Ægir home"><img src="assets/aegir-lockup.svg" alt="Ægir" width="817" height="298"></a>
+      <nav aria-label="Main navigation">
+        <a href="#products">Products</a><a href="#demo">Walkthrough</a><a href="#relay">Relay</a><a href="#compatibility">Compatibility</a>
+      </nav>
+      <a href="https://apps.apple.com/app/id6847172908" class="header-cta">Get Field <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot"></span> FREE MARITIME GROUND CONTROL</p>
+        <h1>Maritime autonomy.<br><span>Made for Apple.</span></h1>
+        <p class="hero-lede">Plan the mission on Mac. Operate from iPad. Follow your fleet on iPhone. A thoughtfully designed native ecosystem for autonomous boats.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://apps.apple.com/app/id6847172908">Download Field for iPad <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#demo">Explore the walkthrough <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-meta">ArduRover &amp; MAVLink · Native Apple apps</p>
+      </div>
+      <div class="hero-visual" id="demo">
+        <div class="demo-border">
+          <div class="demo-top">
+            <div class="demo-name"><img src="assets/aegir-symbol.svg" width="33" height="33" alt=""><div><strong>Njord</strong><small>Coastal circuit · Mission replay</small></div></div>
+            <span class="mode-pill" id="mode-pill">AUTO <span>Armed</span></span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="routeCanvas" width="730" height="450" aria-hidden="true"></canvas>
+            <div class="map-chip">WAYPOINT ROUTE <span>Approx. 20 m legs</span></div>
+            <div class="map-scale" aria-hidden="true">Route schematic</div>
+          </div>
+          <div class="demo-readings" id="demoReadings" role="group" aria-label="Recorded vessel readings">
+            <div><span>Reported heading</span><strong id="heading">182°</strong></div>
+            <div><span>Speed</span><strong id="speed">1.49 <small>m/s</small></strong></div>
+            <div><span>Power</span><strong id="power">15 <small>W</small></strong></div>
+            <div><span>Mission item</span><strong id="waypoint">5 / 7</strong></div>
+          </div>
+          <div class="demo-controls">
+            <button class="play-button" id="playButton" type="button" aria-label="Play mission replay">▶ <span>Play replay</span></button>
+            <label class="sr-only" for="timeline">Mission replay position</label>
+            <input id="timeline" type="range" min="0" max="13" value="4" step="1">
+            <output id="timeDisplay" for="timeline">0:49</output>
+            <button type="button" class="reset-button" id="resetButton" aria-label="Reset mission replay">↺</button>
+          </div>
+        </div>
+        <p class="capture-note">Interactive mission replay · Recorded development telemetry · Schematic route <a href="about-demo.html">About the data</a></p>
+      </div>
+    </section>
+    <section class="feature-line" aria-label="Product principles">
+      <div class="shell feature-line-inner">
+        <div><strong>Native by design</strong><span>Mac · iPad · iPhone</span></div>
+        <div><strong>Built for boats</strong><span>Routes, sensors and vessel state</span></div>
+        <div><strong>Private by choice</strong><span>Local workflows and private networks</span></div>
+        <div><strong>Free to use</strong><span>Core software with no subscription</span></div>
+      </div>
+    </section>
+    <section class="section shell" id="products">
+      <div class="section-intro">
+        <p class="eyebrow">THE ÆGIR FAMILY</p>
+        <h2>One vessel. Every perspective.</h2>
+        <p>Work from the device that fits the moment, from detailed mission preparation to field operations and a quick glance at the fleet.</p>
+      </div>
+      <div class="products-grid">
+        <article class="product product-mac">
+          <div class="product-info">
+            <span class="product-platform">MAC <span class="release-state">Mac App Store launch pending</span></span>
+            <h3>Ægir</h3>
+            <p class="product-tagline">Your maritime command center.</p>
+            <p>Prepare missions, plot coverage, review telemetry, manage controller parameters and investigate recorded data in a native desktop workspace.</p>
+            <ul><li>Route and survey planning, geofences and rally points</li><li>Vessel configuration, telemetry and recording</li><li>Offline-ready workflows and optional AI assistance</li></ul>
+            <a class="text-link" href="#compatibility">Check controller compatibility <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="product-figure mac-figure">
+            <img loading="lazy" src="assets/mac-operations.jpg" alt="Mac Operations workspace with a coastal background map, vessel position, instruments and test traffic observations." width="1250" height="814">
+            <figcaption>Actual Mac development build · Map © <a href="https://www.kartverket.no/en/api-and-data/terms-of-use">Kartverket, Topographic</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+          </figure>
+        </article>
+        <article class="product product-field">
+          <div class="product-info">
+            <span class="product-platform">IPAD <span class="release-state release-live">Available on the App Store</span></span>
+            <h3>Ægir Field</h3>
+            <p class="product-tagline">Take command into the field.</p>
+            <p>Keep the map, vessel state and key instruments within reach. Connect a supported USB radio and observe the boat as you work.</p>
+            <ul><li>Map, live telemetry and vessel controls</li><li>Stored routes and direct offline map access</li><li>Expanded planning, configuration and TCP connectivity in development</li></ul>
+            <a class="button button-primary" href="https://apps.apple.com/app/id6847172908">Download on the App Store <span aria-hidden="true">↗</span></a>
+          </div>
+          <figure class="product-figure field-figure">
+            <div class="figure-tabs" role="group" aria-label="Field product screens"><button type="button" aria-pressed="true" id="fieldRouteTab">Route display</button><button type="button" aria-pressed="false" id="fieldParametersTab">Parameter read</button></div>
+            <img id="fieldScreenshot" loading="lazy" src="assets/field-route.jpg" alt="Field showing a route and numbered waypoints on a Norwegian topographic map." width="1400" height="912">
+            <figcaption id="fieldCaption">Actual Field route detail · Demonstration data · Map © <a href="https://kartkatalog.geonorge.no/no/metadata/1a7d4919-fc5d-4278-9ae9-45ee23f26808">Kartverket, N50</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
+          </figure>
+        </article>
+        <article class="product product-view">
+          <div class="product-info">
+            <span class="product-platform">IPHONE <span class="release-state">Coming soon</span></span>
+            <h3>Ægir View</h3>
+            <p class="product-tagline">Stay aware of your fleet.</p>
+            <p>Follow vessels shared through your private Ægir network. Select the boat that matters and see its latest position, heading, route and reported condition.</p>
+            <ul><li>Compact vessel overview</li><li>Shared route and observed track</li><li>Device and vessel names you recognize</li></ul>
+            <p class="quiet">Development build verified on iPhone. App Store release is upcoming.</p>
+          </div>
+          <div class="phone-preview" aria-label="Illustrative fleet status preview using mission replay data">
+            <div class="phone-top"><img src="assets/aegir-symbol.svg" alt="" width="22" height="22"><span>Fleet overview</span><small>Preview</small></div>
+            <div class="phone-map">
+              <div class="phone-grid"></div>
+              <div class="mini-vessel"><span class="mini-arrow">▲</span><span>Njord</span></div>
+              <div class="phone-track"></div>
+              <div class="phone-coast"></div>
+              <span class="phone-north">N ↑</span>
+            </div>
+            <div class="phone-info">
+              <div class="phone-heading"><strong>Njord</strong><span id="phoneMode">Auto · Armed</span></div>
+              <div class="phone-metrics"><div><small>Heading</small><strong id="phoneHeading">182°</strong></div><div><small>Speed</small><strong id="phoneSpeed">1.49 m/s</strong></div></div>
+              <a class="phone-foot" href="#demo">Linked to the mission replay ↑</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section section-tinted" id="performance">
+      <div class="shell performance-layout">
+        <div class="performance-copy">
+          <p class="eyebrow">MEASURE WHAT IMPROVES</p>
+          <h2>Tuning backed by evidence.</h2>
+          <p>Ægir's developing tuning workbench compares measured behavior, uses ArduRover's QuikTune workflow and verifies the resulting values before presenting a recommendation.</p>
+          <div class="metric-pair"><div><span>Speed RMS</span><strong>0.48 <i>→</i> 0.01 <small>m/s</small></strong></div><div><span>Radial RMS</span><strong>0.29 <i>→</i> 0.02 <small>m</small></strong></div></div>
+          <p class="capture-note">Measured in a linear control-model development test. Open-water tuning validation is planned. <a href="about-demo.html#tuning">Test context</a></p>
+        </div>
+        <figure class="tuning-figure"><img loading="lazy" src="assets/tuning-comparison.png" alt="Actual Ægir before and after QuikTune comparison with two circular tracks and lower measured error after tuning." width="702" height="428"><figcaption>Actual Ægir comparison view · Same scale, before and after</figcaption></figure>
+      </div>
+    </section>
+    <section class="section shell" id="relay">
+      <div class="relay-layout">
+        <div>
+          <p class="eyebrow">IN DEVELOPMENT</p>
+          <h2>Ægir Relay</h2>
+          <p class="relay-lede">Put the connection where it belongs.</p>
+          <p>We're developing a Linux gateway for Raspberry Pi and similar devices, connecting your vessel's MAVLink feed to your private network over Wi-Fi or mobile data.</p>
+          <p>Use Relay as an elevated shore receiver, or install it aboard the vessel with a mobile connection. Tailscale and self-hosted Headscale are planned network options.</p>
+          <a class="button button-secondary" href="mailto:post@ravenforge.no?subject=%C3%86gir%20Relay%20compatibility%20program">Join the compatibility program <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="relay-panel">
+          <div class="relay-tabs" role="group" aria-label="Relay deployment"><button id="shoreTab" type="button" aria-pressed="true">Shore station</button><button id="aboardTab" type="button" aria-pressed="false">Onboard</button></div>
+          <div class="relay-diagram" aria-live="polite">
+            <div class="relay-node"><span class="node-icon vessel-icon" aria-hidden="true">▲</span><strong id="relaySource">Vessel</strong><small id="relaySourceDetail">ArduRover boat</small></div>
+            <div class="relay-link"><span id="relayFirstLink">868 MHz</span><div class="link-track"></div></div>
+            <div class="relay-node relay-node-focus"><img src="assets/aegir-symbol.svg" width="42" height="42" alt=""><strong>Ægir Relay</strong><small id="relayLocation">Shore receiver</small></div>
+            <div class="relay-link"><span id="relaySecondLink">Wi-Fi / LTE</span><div class="link-track"></div></div>
+            <div class="relay-node"><span class="node-icon devices-icon" aria-hidden="true">▣</span><strong>Ægir network</strong><small>Mac · iPad · iPhone</small></div>
+          </div>
+          <p class="relay-description" id="relayDescription">Position the radio receiver where it has the clearest reception, and connect the operator through a private network.</p>
+          <p class="quiet">Product concept · Software and hardware compatibility will be verified before release.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section section-tinted" id="compatibility">
+      <div class="shell compatibility-layout">
+        <div>
+          <p class="eyebrow">START WITH WHAT YOU HAVE</p>
+          <h2>Open standards.<br>Clear compatibility.</h2>
+          <p>Ægir is built for MAVLink and ArduRover boats, with tested hardware combinations and an expanding set of transports. Try a local demo before attaching a controller.</p>
+          <a class="text-link" href="https://github.com/hbsagen/aegir-field-feedback/blob/main/SUPPORT.md">Setup and support <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="compatibility-list">
+          <article><div><h3>ArduRover boat firmware</h3><p>4.6.3 and 4.7.3 verified with native firmware tests; Pixhawk 6C USB bench acceptance on Mac.</p></div><span class="tag">Verified combination</span></article>
+          <article><div><h3>Field USB telemetry</h3><p>iPad Pro M1 with FTDI 0403:6001 at 57,600 baud; two adapters verified with an RFD868x link.</p></div><span class="tag">Verified combination</span></article>
+          <article><div><h3>Network MAVLink</h3><p>TCP client in the Field development build verified over Wi-Fi against ArduRover. Mac supports serial, TCP and UDP.</p></div><span class="tag tag-preview">Development</span></article>
+          <article><div><h3>Private fleet sharing</h3><p>Local and Tailscale/Headscale sharing tested between development builds. Own-device location is optional.</p></div><span class="tag tag-preview">Development</span></article>
+        </div>
+      </div>
+    </section>
+    <section class="section shell closing">
+      <img class="closing-symbol" src="assets/aegir-symbol.svg" alt="" width="96" height="96">
+      <h2>Ready to explore?</h2>
+      <p>Try Field today. Build with us as Ægir expands across Mac, iPad, iPhone and private vessel networks.</p>
+      <div class="actions"><a href="https://apps.apple.com/app/id6847172908" class="button button-primary">Get Ægir Field — free <span aria-hidden="true">↗</span></a><a href="https://github.com/hbsagen/aegir-field-feedback/issues" class="button button-secondary">Share feedback <span aria-hidden="true">↗</span></a></div>
+      <p class="quiet">Core software is free. Optional third-party services, radio equipment and mobile data have their own terms and costs.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><a href="#top" aria-label="Ægir home"><img src="assets/aegir-lockup.svg" alt="Ægir" width="125" height="46"></a><div class="footer-links"><a href="https://github.com/hbsagen/aegir-field-feedback/blob/main/SUPPORT.md">Support</a><a href="https://github.com/hbsagen/aegir-field-feedback/blob/main/PRIVACY.md">Privacy</a><a href="about-demo.html">Demo data &amp; credits</a><a href="mailto:post@ravenforge.no">Contact</a></div><small>© 2026 Ravenforge Dynamics</small></div>
+  </footer>
+</body>
+</html>
