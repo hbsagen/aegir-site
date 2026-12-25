@@ -99,6 +99,8 @@ p { color: var(--muted); }
 .section { padding-block: clamp(3.9rem, 7vw, 6.6rem); scroll-margin-top: 1rem; }
 .section-intro { max-width: 820px; margin-bottom: 3rem; }
 .section-intro p:not(.eyebrow), .performance-copy > p:not(.eyebrow), .compatibility-layout > div:first-child p:not(.eyebrow) { font-size: 1.07rem; }
+.release-note { margin: 0 0 1.4rem; max-width: 76ch; color: var(--muted); font-size: .92rem; }
+.product-info kbd { font-family: inherit; font-weight: 650; color: var(--ice); white-space: nowrap; }
 .products-grid { display: grid; grid-template-columns: 1fr; gap: 1.4rem; }
 .product { border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(125deg,#10243a,#0a192a 65%); padding: clamp(1.2rem, 3vw, 2.5rem); display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(1.3rem, 4vw, 3.5rem); align-items: center; }
 .product-platform { font-size: .69rem; font-weight: 730; letter-spacing: .13em; color: var(--ice); display: flex; flex-wrap: wrap; gap: .5rem .85rem; align-items: center; margin-bottom: 1rem; }

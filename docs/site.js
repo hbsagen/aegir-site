@@ -203,7 +203,7 @@
       byId('relayLocation').textContent = onboard ? 'Aboard the vessel' : 'Shore receiver';
       byId('relaySecondLink').textContent = onboard ? '4G / 5G' : 'Wi-Fi / LTE';
       byId('relayDescription').textContent = onboard
-        ? 'Connect the onboard controller directly to Relay and use mobile coverage to reach authorized Ægir stations through the private network.'
+        ? 'Connect the onboard controller through a compatible USB serial adapter. Use mobile coverage to reach your authorized Ægir stations.'
         : 'Position the radio receiver where it has the clearest reception, and connect the operator through a private network.';
     }
     shore.addEventListener('click', () => setRelayMode(false));

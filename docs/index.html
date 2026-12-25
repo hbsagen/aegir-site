@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071324">
-  <meta name="description" content="Ægir is the free maritime ground control ecosystem for Apple devices. Plan vessel missions on Mac, operate from iPad, and follow your fleet on iPhone.">
+  <meta name="description" content="Plan routes on Mac, operate a supported ArduRover boat from iPad and follow your fleet on iPhone. Share vessel data and talk to your crew on a private network.">
   <meta property="og:title" content="Ægir | Maritime autonomy for Apple devices">
-  <meta property="og:description" content="Free maritime ground control. One connected ecosystem for autonomous boats.">
+  <meta property="og:description" content="Plan a survey, follow your boat and see who’s at the controls. Free maritime ground control for Mac, iPad and iPhone.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://hbsagen.github.io/aegir-site/">
   <meta property="og:image:alt" content="Ægir maritime ground control, showing the Njord mission replay.">
@@ -22,7 +22,7 @@
         "downloadUrl":"https://apps.apple.com/app/id6847172908","url":"https://hbsagen.github.io/aegir-site/#products",
         "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
       {"@type":"SoftwareApplication","name":"Ægir View","alternateName":"Aegir View","applicationCategory":"UtilitiesApplication",
-        "operatingSystem":"iOS","description":"Free fleet observation with shared vessel positions, tracks and telemetry on iPhone. Requires Ægir for Mac or Ægir Field for iPad connected to the vessel.",
+        "operatingSystem":"iOS","description":"Follow shared vessel positions, tracks and telemetry on iPhone. Live data requires Ægir on Mac, Ægir Field on iPad or a compatible Ægir Relay.",
         "downloadUrl":"https://apps.apple.com/app/id6849690946","url":"https://hbsagen.github.io/aegir-site/#products",
         "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
     ]
@@ -36,7 +36,7 @@
     <div class="header-inner shell">
       <a href="#top" class="brand" aria-label="Ægir home"><img src="assets/aegir-lockup.svg" alt="Ægir" width="817" height="298"></a>
       <nav aria-label="Main navigation">
-        <a href="#products">Products</a><a href="#demo">Walkthrough</a><a href="#relay">Relay</a><a href="#compatibility">Compatibility</a>
+        <a href="#products">Products</a><a href="#demo">Walkthrough</a><a href="#team">Team</a><a href="#relay">Relay</a><a href="#compatibility">Compatibility</a>
       </nav>
       <a href="#products" class="header-cta">Get the apps <span aria-hidden="true">↗</span></a>
     </div>
@@ -46,7 +46,7 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="availability-dot"></span> FREE MARITIME GROUND CONTROL</p>
         <h1>Maritime autonomy.<br><span>Made for Apple.</span></h1>
-        <p class="hero-lede">Plan the mission on Mac. Operate from iPad. Follow your fleet on iPhone. Ægir and Field connect to the vessel and share its data with View.</p>
+        <p class="hero-lede">Plan the mission on Mac. Operate from iPad. Follow your fleet on iPhone. Share routes, see who’s at the controls and talk to your crew on a private network.</p>
         <div class="actions">
           <a class="button button-primary" href="https://apps.apple.com/app/id6847172908">Download Field for iPad <span aria-hidden="true">↗</span></a>
           <a class="button button-secondary" href="https://apps.apple.com/app/id6849690946">Download View for iPhone <span aria-hidden="true">↗</span></a>
@@ -93,16 +93,21 @@
       <div class="section-intro">
         <p class="eyebrow">THE ÆGIR FAMILY</p>
         <h2>One vessel. Every perspective.</h2>
-        <p>Work from the device that fits the moment, from detailed mission preparation to field operations and a quick glance at the fleet.</p>
+        <p>Connect a supported boat to Ægir, Field or Relay. Everyone on your private network can follow the vessels shared with them, from the first waypoint to the last.</p>
       </div>
+      <p class="release-note">Field 0.1.2 and View 0.1.1 are available now. The features below reflect the releases submitted to Apple on December 25, 2026, including Field 0.1.3, View 0.1.2 and Ægir for Mac.</p>
       <div class="products-grid">
         <article class="product product-mac">
           <div class="product-info">
-            <span class="product-platform">MAC <span class="release-state">Submitted to App Review</span></span>
+            <span class="product-platform">MAC <span class="release-state">0.1.0 · Submitted to App Review</span></span>
             <h3>Ægir</h3>
             <p class="product-tagline">Your maritime command center.</p>
-            <p>Prepare missions, plot coverage, review telemetry, manage controller parameters and investigate recorded data in a native desktop workspace.</p>
-            <ul><li>Route and survey planning, geofences and rally points</li><li>Vessel configuration, telemetry and recording</li><li>Offline-ready workflows and optional AI assistance</li></ul>
+            <p>Sketch a route, turn a survey area into parallel lines and review the run on your Mac. Press <kbd>⌘K</kbd> to find a command in English or Norwegian from anywhere in Ægir.</p>
+            <ul>
+              <li>Read a route from the boat, edit a copy and verify the write</li>
+              <li>See stations, vessels and operators in Network Map</li>
+              <li>Replay telemetry, plot sensor readings and compare runs</li>
+            </ul>
             <a class="text-link" href="#compatibility">Check controller compatibility <span aria-hidden="true">→</span></a>
           </div>
           <figure class="product-figure mac-figure">
@@ -115,8 +120,12 @@
             <span class="product-platform">IPAD <span class="release-state release-live">Available on the App Store</span></span>
             <h3>Ægir Field</h3>
             <p class="product-tagline">Take command into the field.</p>
-            <p>Keep the map, vessel state and key instruments within reach. Connect a supported USB radio and observe the boat as you work.</p>
-            <ul><li>Map, live telemetry and vessel controls</li><li>Stored routes and direct offline map access</li><li>Route planning, parameter configuration and TCP connectivity</li></ul>
+            <p>Plan a route at the dock and follow every waypoint on the water. Keep the map, instruments and controls together on your iPad, with clear feedback from the controller.</p>
+            <ul>
+              <li>Use the Search tab to find commands in English or Norwegian</li>
+              <li>Plan offline with downloaded Kartverket N50 areas in Norway</li>
+              <li>Compare parameter values and verify the result after writing</li>
+            </ul>
             <a class="button button-primary" href="https://apps.apple.com/app/id6847172908">Download on the App Store <span aria-hidden="true">↗</span></a>
           </div>
           <figure class="product-figure field-figure">
@@ -130,8 +139,12 @@
             <span class="product-platform">IPHONE <span class="release-state release-live">Available on the App Store</span></span>
             <h3>Ægir View</h3>
             <p class="product-tagline">Stay aware of your fleet.</p>
-            <p>View requires Ægir for Mac or Ægir Field for iPad to connect to your vessel and share its data over your private network. Select the boat that matters and see its latest position, heading, route and reported condition.</p>
-            <ul><li>Compact vessel overview</li><li>Shared route and observed track</li><li>Device and vessel names you recognize</li></ul>
+            <p>Where’s the boat? Who’s at the controls? Tap a vessel to see its position, track, shared route and available telemetry. Live data comes from Ægir on Mac, Field on iPad or a compatible Relay on your private network.</p>
+            <ul>
+              <li>See the operator and reporting station separately</li>
+              <li>Copy a position or message a teammate</li>
+              <li>Request Hold when a compatible station grants access</li>
+            </ul>
             <a class="button button-primary" href="https://apps.apple.com/app/id6849690946">Download on the App Store <span aria-hidden="true">↗</span></a>
           </div>
           <div class="phone-preview" aria-label="Illustrative fleet status preview using mission replay data">
@@ -152,6 +165,21 @@
         </article>
       </div>
     </section>
+    <section class="section section-tinted" id="team">
+      <div class="shell compatibility-layout">
+        <div>
+          <p class="eyebrow">YOUR PRIVATE NETWORK</p>
+          <h2>One crew, wherever you are.</h2>
+          <p>On Mac, open Network Map to add a device. Scan a QR code on iPad or iPhone, or enter the setup code manually. Working with just an iPad and iPhone? Host the local network in Field and join it in View.</p>
+          <a class="text-link" href="https://github.com/hbsagen/aegir-field-feedback/blob/main/SUPPORT.md#connect-your-crew">Connect your crew <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="compatibility-list">
+          <article><div><h3>Know who’s at the controls</h3><p>See the vessel, the operator and the station reporting telemetry. Choose which sources to show on your own map.</p></div></article>
+          <article><div><h3>Talk to the right person</h3><p>Open Team to message everyone or reach one station directly. Delivery indicators show which messages have reached another device.</p></div></article>
+          <article><div><h3>Hand over a vessel</h3><p>For a supported Relay, an authorized operator selects the vessel in Operations and requests control. Release the reservation when you hand over.</p></div></article>
+        </div>
+      </div>
+    </section>
     <section class="section section-tinted" id="performance">
       <div class="shell performance-layout">
         <div class="performance-copy">
@@ -167,12 +195,12 @@
     <section class="section shell" id="relay">
       <div class="relay-layout">
         <div>
-          <p class="eyebrow">IN DEVELOPMENT</p>
+          <p class="eyebrow">LINUX TELEMETRY STATION</p>
           <h2>Ægir Relay</h2>
           <p class="relay-lede">Put the connection where it belongs.</p>
-          <p>We're developing a Linux gateway for Raspberry Pi and similar devices, connecting your vessel's MAVLink feed to your private network over Wi-Fi or mobile data.</p>
-          <p>Use Relay as an elevated shore receiver, or install it aboard the vessel with a mobile connection. Tailscale and self-hosted Headscale are planned network options.</p>
-          <a class="button button-secondary" href="mailto:post@ravenforge.no?subject=%C3%86gir%20Relay%20compatibility%20program">Join the compatibility program <span aria-hidden="true">↗</span></a>
+          <p>Place a Raspberry Pi or another 64-bit Linux computer where your radio has the clearest signal. Ægir Relay 0.7 connects up to five USB telemetry radios to your private Tailscale or Headscale network.</p>
+          <p>Each radio can serve a different vessel, with its own operator reservation. New radios start in observation mode. On a managed station, the Mac that set it up can grant access to selected operators on Mac and iPad.</p>
+          <a class="button button-secondary" href="https://github.com/hbsagen/aegir-field-feedback/blob/main/SUPPORT.md#set-up-relay">Relay setup guide <span aria-hidden="true">↗</span></a>
         </div>
         <div class="relay-panel">
           <div class="relay-tabs" role="group" aria-label="Relay deployment"><button id="shoreTab" type="button" aria-pressed="true">Shore station</button><button id="aboardTab" type="button" aria-pressed="false">Onboard</button></div>
@@ -184,7 +212,7 @@
             <div class="relay-node"><span class="node-icon devices-icon" aria-hidden="true">▣</span><strong>Ægir network</strong><small>Mac · iPad · iPhone</small></div>
           </div>
           <p class="relay-description" id="relayDescription">Position the radio receiver where it has the clearest reception, and connect the operator through a private network.</p>
-          <p class="quiet">Product concept · Software and hardware compatibility will be verified before release.</p>
+          <p class="quiet">Use a compatible MAVLink link and a private network. Check the Linux and radio requirements before setup.</p>
         </div>
       </div>
     </section>
@@ -200,7 +228,7 @@
           <article><div><h3>ArduRover boat firmware</h3><p>4.6.3 and 4.7.3 verified with native firmware tests; Pixhawk 6C USB bench acceptance on Mac.</p></div><span class="tag">Verified combination</span></article>
           <article><div><h3>Field USB telemetry</h3><p>iPad Pro M1 with FTDI 0403:6001 at 57,600 baud; two adapters verified with an RFD868x link.</p></div><span class="tag">Verified combination</span></article>
           <article><div><h3>Network MAVLink</h3><p>Field TCP client verified over Wi-Fi against ArduRover. The Mac development build supports serial, TCP and UDP.</p></div><span class="tag tag-preview">Development</span></article>
-          <article><div><h3>Private fleet sharing</h3><p>Local and Tailscale/Headscale sharing tested between development builds. Own-device location is optional.</p></div><span class="tag tag-preview">Development</span></article>
+          <article><div><h3>Private fleet sharing</h3><p>Join a local network hosted by a Mac or iPad, or connect the apps to the same Tailscale or Headscale network across sites. Sharing your own position is optional.</p></div><span class="tag">Tested</span></article>
         </div>
       </div>
     </section>
