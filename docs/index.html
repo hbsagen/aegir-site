@@ -200,7 +200,11 @@
           <p class="relay-lede">One shore station for up to five USVs.</p>
           <p>Place a Raspberry Pi or another 64-bit Linux computer where your radios have the clearest signal. Ægir Relay 0.7 connects up to five USB telemetry radios to your private Tailscale or Headscale network. Your crew can follow the vessels on Mac, iPad and iPhone, even when the Mac is offline.</p>
           <p>Each radio can serve a different vessel, with its own operator reservation. New radios start in observation mode. On a managed station, the Mac that set it up can grant access to selected operators on Mac and iPad.</p>
-          <a class="button button-secondary" href="https://github.com/hbsagen/aegir-field-feedback/blob/main/SUPPORT.md#set-up-relay">Relay setup guide <span aria-hidden="true">↗</span></a>
+          <div class="actions">
+            <a class="button button-primary" href="https://github.com/hbsagen/aegir-field-feedback/releases/tag/relay-v0.7.0">Download Relay 0.7.0</a>
+            <a class="button button-secondary" href="https://github.com/hbsagen/aegir-field-feedback/blob/main/SUPPORT.md#set-up-relay">Setup guide <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="quiet">Choose ARM64 for 64-bit Raspberry Pi OS or AMD64 for Intel and AMD Linux. Keep the archive compressed. On Mac, open Network Map → Add device → Add Relay.</p>
         </div>
         <div class="relay-panel">
           <div class="relay-tabs" role="group" aria-label="Relay deployment"><button id="shoreTab" type="button" aria-pressed="true">Shore station</button><button id="aboardTab" type="button" aria-pressed="false">Onboard</button></div>
