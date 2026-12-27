@@ -3,6 +3,7 @@
   "brand_export_commit": "afdc2c7",
   "field_tcp_capture_commit": "9e3f79d",
   "mission_observations_commit": "afdc2c7",
+  "mac_route_review": "Original Mac 140 capture, build/auto-123/waypoints-140-review.png. Reduced copy at 0e1557e:docs/evidence/2026-12-27-waypoints/140-review.png",
   "map_credits": "Kartverket N50 and Topographic, CC BY 4.0, source links in public site",
   "assets_sha256": {
     "DejaVu-notice.txt": "ba483ebbb207245422bb33cd00853af75916c6e81c2d8dc231527ae42600bf71",
@@ -11,6 +12,7 @@
     "field-parameters.jpg": "5b197c4a049c9dd060a91ea4fdd20ae2ce32db9ad100680121047bdf54f52b69",
     "field-route.jpg": "b01b79a242dd450eb070ae3a5862ac2be59665ffc90532d47bd5cdbe0c2f7429",
     "mac-operations.jpg": "a2afa863e4b073e50ba68dc0d364d1381903ab38f6a9ca12b670b89570e89302",
+    "mac-route-review.png": "5e9249f690ce44f088550327e76b38a1d812d15660658d82dfe19371891fd957",
     "rehearsal.js": "6d3d3baef0e772f1038827ea81e4c7520758b1d8f8d2e07a6d90721269f2f727",
     "social-preview.jpg": "68f1becf38461d07b05ee840c99eb3ad375a89e295a232a9669f14d7df1eee0e",
     "tuning-comparison.png": "94562e37f94867bcd82360b802c410a7b4ec8817ec9de7f1d77f5f3fafad64e0"

@@ -36,7 +36,7 @@
     <div class="header-inner shell">
       <a href="#top" class="brand" aria-label="Ægir home"><img src="assets/aegir-lockup.svg" alt="Ægir" width="817" height="298"></a>
       <nav aria-label="Main navigation">
-        <a href="#products">Products</a><a href="#demo">Walkthrough</a><a href="#team">Team</a><a href="#relay">Relay</a><a href="#compatibility">Compatibility</a>
+        <a href="#products">Products</a><a href="#demo">Demo</a><a href="#routes">Routes</a><a href="#team">Team</a><a href="#relay">Relay</a><a href="#compatibility">Hardware</a>
       </nav>
       <a href="#products" class="header-cta">Get the apps <span aria-hidden="true">↗</span></a>
     </div>
@@ -51,7 +51,7 @@
           <a class="button button-primary" href="https://apps.apple.com/app/id6847172908">Download Field for iPad <span aria-hidden="true">↗</span></a>
           <a class="button button-secondary" href="https://apps.apple.com/app/id6849690946">Download View for iPhone <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="hero-meta">ArduRover &amp; MAVLink · <a href="#relay">Ægir Relay for Linux</a></p>
+        <p class="hero-meta">ArduRover &amp; MAVLink · <a href="#routes">Explore route controls</a> · <a href="#relay">Ægir Relay for Linux</a></p>
       </div>
       <div class="hero-visual" id="demo">
         <div class="demo-border">
@@ -95,11 +95,10 @@
         <h2>One vessel. Every perspective.</h2>
         <p>Connect a supported boat to Ægir, Field or Relay. Everyone on your private network can follow the vessels shared with them, from the first waypoint to the last.</p>
       </div>
-      <p class="release-note">Field 0.1.2 and View 0.1.1 are available now. The features below reflect the releases submitted to Apple on December 25, 2026, including Field 0.1.3, View 0.1.2 and Ægir for Mac.</p>
       <div class="products-grid">
         <article class="product product-mac">
           <div class="product-info">
-            <span class="product-platform">MAC <span class="release-state">0.1.0 · Submitted to App Review</span></span>
+            <span class="product-platform">MAC <span class="release-state">0.1.0 · Submitted for App Review</span></span>
             <h3>Ægir</h3>
             <p class="product-tagline">Your maritime command center.</p>
             <p>Sketch a route, turn a survey area into parallel lines and review the run on your Mac. Press <kbd>⌘K</kbd> to find a command in English or Norwegian from anywhere in Ægir.</p>
@@ -108,7 +107,8 @@
               <li>See stations, vessels and operators in Network Map</li>
               <li>Replay telemetry, plot sensor readings and compare runs</li>
             </ul>
-            <a class="text-link" href="#compatibility">Check controller compatibility <span aria-hidden="true">→</span></a>
+            <p class="quiet">Requires Apple silicon and macOS 27.2 or later.</p>
+            <a class="text-link" href="#routes">See the latest route controls <span aria-hidden="true">→</span></a>
           </div>
           <figure class="product-figure mac-figure">
             <img loading="lazy" src="assets/mac-operations.jpg" alt="Mac Operations workspace with a coastal background map, vessel position, instruments and test traffic observations." width="1250" height="814">
@@ -117,7 +117,7 @@
         </article>
         <article class="product product-field">
           <div class="product-info">
-            <span class="product-platform">IPAD <span class="release-state release-live">Available on the App Store</span></span>
+            <span class="product-platform">IPAD <span class="release-state release-live">0.1.3 · Available on the App Store</span></span>
             <h3>Ægir Field</h3>
             <p class="product-tagline">Take command into the field.</p>
             <p>Plan a route at the dock and follow every waypoint on the water. Keep the map, instruments and controls together on your iPad, with clear feedback from the controller.</p>
@@ -136,7 +136,7 @@
         </article>
         <article class="product product-view">
           <div class="product-info">
-            <span class="product-platform">IPHONE <span class="release-state release-live">Available on the App Store</span></span>
+            <span class="product-platform">IPHONE <span class="release-state release-live">0.1.2 · Available on the App Store</span></span>
             <h3>Ægir View</h3>
             <p class="product-tagline">Stay aware of your fleet.</p>
             <p>Where’s the boat? Who’s at the controls? Tap a vessel to see its position, track, shared route and available telemetry. Live data comes from Ægir on Mac, Field on iPad or a compatible Relay on your private network.</p>
@@ -164,6 +164,21 @@
           </div>
         </article>
       </div>
+    </section>
+    <section class="section shell route-layout" id="routes">
+      <div>
+        <p class="eyebrow">MAC &amp; IPAD · DEVELOPMENT PREVIEW</p>
+        <h2>How long will one lap take?</h2>
+        <p>At 0.5 m/s, a 120-meter circuit takes about four minutes. Check the vessel, distance, speed and estimated time in one view. When you write the route, Ægir reads it back and verifies every item.</p>
+        <p>In AUTO, use the arrows beside the vessel selector to move forward or back one waypoint. On a loop, you can go straight from the last point to the first. Confirm the new target and watch for the controller’s response.</p>
+        <a class="text-link" href="#compatibility">Check controller compatibility <span aria-hidden="true">→</span></a>
+      </div>
+      <figure>
+        <a class="route-preview" href="assets/mac-route-review.png" aria-label="Open the full Mac Route Planning screenshot">
+          <img loading="lazy" src="assets/mac-route-review.png" alt="Write Route review for a four-waypoint circuit, showing 120 meters, a planning speed of 0.5 meters per second and an estimated four minutes per lap." width="3420" height="2146">
+        </a>
+        <figcaption>Ægir for Mac · <a href="assets/mac-route-review.png">Full screenshot</a> · <a href="about-demo.html#routes">Test details</a></figcaption>
+      </figure>
     </section>
     <section class="section section-tinted" id="team">
       <div class="shell compatibility-layout">
