@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hbsagen.github.io/aegir-site/</loc></url>
-  <url><loc>https://hbsagen.github.io/aegir-site/about-demo.html</loc></url>
+  <url><loc>https://ravenforge.no/aegir/</loc></url>
+  <url><loc>https://ravenforge.no/aegir/no/</loc></url>
+  <url><loc>https://ravenforge.no/aegir/about-demo/</loc></url>
+  <url><loc>https://ravenforge.no/aegir/no/about-demo/</loc></url>
 </urlset>
